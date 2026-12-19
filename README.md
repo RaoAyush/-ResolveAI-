@@ -1,6 +1,6 @@
 # ResolveAI · NovaCart support platform
 
-Local portfolio project for Ayush Yadav. One React application serves customers, support agents and administrators. FastAPI, LangGraph, PostgreSQL with pgvector, Redis and Celery run locally. The default demo uses deterministic fixtures. Groq and Google Gemini are the only external AI options. No real payments, email delivery or order fulfilment.
+Local portfolio project . One React application serves customers, support agents and administrators. FastAPI, LangGraph, PostgreSQL with pgvector, Redis and Celery run locally. The default demo uses deterministic fixtures. Groq and Google Gemini are the only external AI options. No real payments, email delivery or order fulfilment.
 
 ## Start without Docker
 
