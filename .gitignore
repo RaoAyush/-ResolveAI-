@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.*cache/
+test-results/
+week1-verification.txt
+.local-demo/
+private_uploads/
+verification.txt
+.env.example

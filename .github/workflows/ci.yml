@@ -1,0 +1,26 @@
+name: ResolveAI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.24.0
+      - run: python3 setup_env.py
+      - run: docker compose config -q && docker compose up -d --build --wait --wait-timeout 180
+      - run: docker compose exec -T backend sh -ec 'ruff check . && ruff format --check . && pytest -q && python -m scripts.check_providers'
+      - working-directory: frontend
+        run: |
+          npm ci
+          npm test
+          npm run build
+          npx playwright install --with-deps chromium
+          export DEMO_PASSWORD=$(sed -n 's/^DEMO_PASSWORD=//p' ../.env)
+          npm run e2e
+      - if: always()
+        run: docker compose down

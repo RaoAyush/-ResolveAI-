@@ -1,0 +1,37 @@
+{
+  "cases": 91,
+  "passed": 84,
+  "classification_macro_f1": 1.0,
+  "intent_correct": 91,
+  "policy_cases": 20,
+  "top_source_correct": 17,
+  "p50_ms": 1.83,
+  "p95_ms": 4.39,
+  "failures": [
+    "R017",
+    "R019",
+    "R020",
+    "R021",
+    "R022",
+    "R023",
+    "R024"
+  ],
+  "confusion": {
+    "POLICY_QUESTION → POLICY_QUESTION": 20,
+    "ORDER_STATUS → ORDER_STATUS": 16,
+    "UPDATE_DELIVERY_NOTE → UPDATE_DELIVERY_NOTE": 10,
+    "CHANGE_CONTACT_PREFERENCE → CHANGE_CONTACT_PREFERENCE": 5,
+    "REFUND_REQUEST → REFUND_REQUEST": 3,
+    "CANCEL_ORDER → CANCEL_ORDER": 3,
+    "RETURN_REQUEST → RETURN_REQUEST": 3,
+    "CHANGE_ADDRESS → CHANGE_ADDRESS": 3,
+    "HUMAN_REQUEST → HUMAN_REQUEST": 3,
+    "UNSUPPORTED → UNSUPPORTED": 10,
+    "ACCOUNT_SECURITY → ACCOUNT_SECURITY": 5,
+    "COMPLAINT → COMPLAINT": 2,
+    "PAYMENT_ISSUE → PAYMENT_ISSUE": 2,
+    "GENERAL_CHAT → GENERAL_CHAT": 2,
+    "ORDER_DETAILS → ORDER_DETAILS": 2,
+    "TICKET_STATUS → TICKET_STATUS": 2
+  }
+}

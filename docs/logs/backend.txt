@@ -1,0 +1,9 @@
+No broken requirements found.
+All checks passed!
+41 files already formatted
+AI mode mock
+Vector length 768
+Vector length 768
+Provider checks passed mock
+....................                                                     [100%]
+20 passed in 7.95s
